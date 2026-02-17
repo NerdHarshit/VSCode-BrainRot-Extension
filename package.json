@@ -1,0 +1,38 @@
+{
+  "name": "vs-brainrot",
+  "displayName": "VS Brainrot",
+  "description": "Play relaxing or brainrot videos in sidebar",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "main": "./out/extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "brainrot-sidebar",
+          "title": "Brainrot",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "brainrot-sidebar": [
+        {
+          "id": "brainrotView",
+          "name": "Player"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ."
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.109.0",
+    "typescript": "^5.0.0"
+  }
+}
